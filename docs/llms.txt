@@ -9,10 +9,18 @@
 - [堂测网首页](https://xeenet.github.io/tangest/)
 - [堂测动态](https://xeenet.github.io/tangest/blogging.html)
 - [堂测网产品与服务](https://xeenet.github.io/tangest/servies.html)
-- [堂测近期常见问题汇总](https://xeenet.github.io/tangest/faq.html)
+- [堂测近期常见问题汇总](https://www.tangest.com/2025/12/22/堂测近期常见问题汇总/)
 
 ## 文章
 
+- [TAIWE教师AI素养课程 第6节：机器出草稿，教师做判断](https://xeenet.github.io/tangest/taiwe-teacher-ai-literacy-06.html)
+- [评估有效性检查：一份评估到底在测什么](https://xeenet.github.io/tangest/taiwe-skill-10-assessment_validity_checker.html)
+- [评估方案设计（assessment_design_orchestrator）：从学习目标出发，选对评估路径](https://xeenet.github.io/tangest/taiwe-skill-09-assessment_design_orchestrator.html)
+- [教育AI追踪·中文世界：大调查照出不均衡，课堂在立自己的规矩](https://xeenet.github.io/tangest/ai-zhuizong-zhongwen-2026-11-16-22.html)
+- [教育AI追踪·英文世界：学校在要选择权，考试在要真实性](https://xeenet.github.io/tangest/ai-zhuizong-yingwen-2026-11-16-22.html)
+- [TAIWE教师AI素养课程 第5节：先问三句，再决定用不用 AI](https://xeenet.github.io/tangest/taiwe-teacher-ai-literacy-05.html)
+- [美育作品风格分析与资源推荐（artwork_style_analysis）：把学生作品观察整理成可用的分析与建议](https://xeenet.github.io/tangest/taiwe-skill-08-artwork_style_analysis.html)
+- [TAIWE教师AI素养课程 第4节：AI 说的对，但未必是真](https://xeenet.github.io/tangest/taiwe-teacher-ai-literacy-04.html)
 - [教研文章初稿](https://xeenet.github.io/tangest/taiwe-skill-07-article_draft.html)
 - [什么是版本管理](https://xeenet.github.io/tangest/shen-me-shi-ban-ben-guan-li.html)
 - [试卷改不完，先分清哪类题能交给 AI](https://xeenet.github.io/tangest/shi-juan-gai-bu-wan-xian-fen-lei.html)
