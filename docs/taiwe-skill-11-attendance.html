@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考勤管理方案 - 堂测网</title>
+<meta name="description" content="早自习前十分钟，教室里空着几个座位，说不清谁迟到、谁请假、谁没来也没说。这一期讲 TAIWE 的 attendance 技能：一次生成班级考勤的六部分方案和三张模板，附示例片段与使用边界。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="堂测网">
+<meta property="og:title" content="考勤管理方案 - 堂测网">
+<meta property="og:description" content="早自习前十分钟，教室里空着几个座位，说不清谁迟到、谁请假、谁没来也没说。这一期讲 TAIWE 的 attendance 技能：一次生成班级考勤的六部分方案和三张模板，附示例片段与使用边界。">
+<meta property="og:url" content="https://xeenet.github.io/tangest/taiwe-skill-11-attendance.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="考勤管理方案 - 堂测网">
+<meta name="twitter:description" content="早自习前十分钟，教室里空着几个座位，说不清谁迟到、谁请假、谁没来也没说。这一期讲 TAIWE 的 attendance 技能：一次生成班级考勤的六部分方案和三张模板，附示例片段与使用边界。">
+<link rel="canonical" href="https://xeenet.github.io/tangest/taiwe-skill-11-attendance.html">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"考勤管理方案","datePublished":"2026-11-30","author":{"@type":"Organization","name":"堂测"},"publisher":{"@type":"Organization","name":"堂测"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://xeenet.github.io/tangest/taiwe-skill-11-attendance.html"}}
+</script>
+</head>
+<body>
+<header class="topnav"><div class="topnav-inner">
+<a class="logo" href="index.html">堂测<em>网</em></a>
+<nav>
+<a href="index.html">首页</a>
+<a href="index.html#articles" class="active">文章</a>
+<a href="blogging.html">堂测动态</a>
+<a href="servies.html">相关报道</a>
+<a href="faq.html">帮助</a>
+</nav>
+</div></header>
+<main class="main">
+<nav class="crumbs"><a href="index.html">首页</a> / <a href="index.html#articles">文章</a> / 考勤管理方案</nav>
+<article class="article">
+<h1>考勤管理方案</h1>
+<div class="meta"><b>堂测小编</b> · 2026-11-30 · 堂测网</div>
+<div class="article-body">
+<p>官网 Blog</p>
+<p>考勤管理方案是 <a href="https://taiwe.cn">TAIWE</a> 内置的一项教育技能，技能名 attendance。它把班级考勤从到校时间、签到、请假，一直写到异常处理、统计报表和奖惩措施，并附签到表、请假条、统计表三张模板和统计分析方法。</p>
+<h2>场景：考勤卡在哪一步</h2>
+<p>早上 7:20，班主任进教室，几个座位空着。谁是迟到、谁是请假、谁没来也没说，一时对不上。考勤本上符号不统一，昨天的记录还停在半行。到了月底要报出勤率、评全勤、找需要关注的学生，数据散在几个人的本子上，只能一栏一栏往回翻。</p>
+<p>问题不在“记不记”，在于规矩事先没说清、出了问题没有依据、数据没有统一的统计口径。</p>
+<h2>怎么用：输入五项，输出六部分</h2>
+<p>老师需要提供的参数：</p>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>必填</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>班级</td>
+<td>是</td>
+<td>例如“高一(3)班”</td>
+</tr>
+<tr>
+<td>学生人数</td>
+<td>否</td>
+<td>默认 45 人</td>
+</tr>
+<tr>
+<td>考勤方式</td>
+<td>否</td>
+<td>人工签到 / 电子打卡 / 混合</td>
+</tr>
+<tr>
+<td>请假流程</td>
+<td>否</td>
+<td>默认需书面请假条</td>
+</tr>
+<tr>
+<td>学段</td>
+<td>否</td>
+<td>默认高中</td>
+</tr>
+</tbody>
+</table>
+<p>表中 45 人为默认参数；班级、时间等为示例内容，仅作示意。</p>
+<p>输出包含六个部分，按以下顺序组织。</p>
+<p><strong>考勤制度</strong>：到校时间、迟到早退缺勤标准、记录方式。<strong>签到流程</strong>：每日签到步骤、签到表格式与符号说明。<strong>请假流程</strong>：事假、病假、公假三类，审批分级，请假条模板与补假规定。<strong>异常处理</strong>：迟到、缺勤、早退的处理办法。<strong>统计报表</strong>：每周统计表、每月统计表、出勤率公式。<strong>奖惩措施</strong>：全勤、班级达标、迟到缺勤的处理口径。</p>
+<p>另附三张模板：签到表（横为周内日期、竖为学号姓名、格内打符号）、请假条（三类勾选、家长签字与联系电话、班主任意见）、统计表（每周人次统计与每月个人出勤率）。</p>
+<p>调用方式：<a href="https://taiwe.cn">TAIWE</a> 会根据老师输入的内容自动匹配并启用相应技能；老师也可以直接输入英文技能名调用，例如 /attendance。可匹配的说法包括“帮我设计考勤管理方案”、“生成请假制度和流程”、“写一份考勤统计表模板”、“帮我设计迟到早退处理办法”、“生成考勤异常处理方案”。</p>
+<h2>示例：迟到与缺勤的处理口径</h2>
+<p>以高一(3)班、45 人、人工签到为例（示例数据，仅作示意）。</p>
+<p>迟到按次数四级递增：第 1 次口头提醒；第 2 次书面警告并通知家长；第 3 次班主任约谈家长；第 4 次及以上上报年级组长处理。</p>
+<p>缺勤四步：发现缺勤立即电话联系家长、确认学生安全、了解缺勤原因、无故缺勤按学校规定处理。早退需提前请假，无故早退视为违纪，紧急情况可先离校、事后补假。</p>
+<p>请假审批按天数分级：1 天以内班主任批准，1—3 天年级组长批准，3 天以上教务处批准；公假由组织活动的教师开公假条交班主任备案。突发疾病可先电话请假，返校当天补交，逾期未补假视为缺勤。</p>
+<p>统计口径：出勤率 =（应出勤天数 - 缺勤天数 - 请假天数）/ 应出勤天数 × 100%。班级出勤率目标 98% 以上、重点关注出勤率低于 95% 的学生，这两项为文档中的示例值，仅作示意。</p>
+<p>统计表示例摘录（示例数据，仅作示意）：每周迟到人次 3/2/4/1、缺勤 1/0/2/1、请假 2/3/1/2、全勤 42/43/40/42；每月个人出勤率示例为 100%、95%、95%。</p>
+<h2>为什么这样设计：每项规定挂到人和时点</h2>
+<p>方案里几乎每一条都同时指定了动作、执行人和时点：7:20 到教室，7:20—7:30 逐一点名，7:30 之后到校记迟到，每周五汇总，每月末统计；副班长记录，班主任审批，年级组长接第四次以上的迟到。责任和时点固定，有助于减少临场判断，降低对个人记性的依赖。</p>
+<h2>边界</h2>
+<ul>
+<li>方案不代替班主任和学校做最终决定。奖惩积分为示例方案口径（如月度全勤 +3、学期全勤颁发“全勤之星”奖状 + 积分 +10、班级达标全班 +5、无故缺勤 -5、代人签到双方各扣 5 分，均为示例数据，仅作示意）。</li>
+<li>缺勤第一步是电话联系家长、确认学生安全，这一步是硬性流程，无法用表格替代。</li>
+<li>特殊情况按文档原文处理：恶劣天气适当放宽到校时间；交通故障提供证明后视为正常出勤；集体活动统一公假，不计入个人考勤；传染病隔离按病假处理，不扣分。</li>
+<li>学校已有正式考勤制度或电子打卡流程的，先以现行制度为准；需整理、补齐模板或流程时，先核对冲突再决定是否使用，避免在没核对的情况下另建一套并行维护。</li>
+<li>技能产出为方案文本与模板，不负责日常打卡记录的自动采集；电子打卡为方案设定项。</li>
+<li>文档中的班级、人数、时间、次数、积分、98%、95% 均为示例数据，仅作示意；模板中的姓名、学号、家长电话为占位内容，真实信息按学校规定保管。</li>
+</ul>
+<h2>FAQ</h2>
+<p><strong>Q：老师必须填满五项参数吗？</strong>
+A：不必。只有班级是必填，其余四项不填会按默认值处理。</p>
+<p><strong>Q：输出的方案能直接用吗？</strong>
+A：可作为与班主任及学校确认的方案草案，再按实际制度调整后使用。它是完整的一套方案文本加三张模板，具体条款、积分标准、到校时间需要按班级和学校实际情况调整。</p>
+<p><strong>Q：和学校已有的考勤制度冲突怎么办？</strong>
+A：先以学校制度为准。如需整理、补齐模板或流程，先核对冲突再决定是否使用；技能适合用来把规矩写清、把流程补齐，不要在没核对的情况下与现行制度并行成两套。</p>
+<p><strong>Q：能自动统计每天的考勤记录吗？</strong>
+A：不。技能产出统计表模板和统计方法，日常记录仍由班级按流程填写。</p>
+<p><strong>Q：考勤数据还能做什么？</strong>
+A：可按文档给出的联动方式继续：班级画像分析（class_profile）、统计表可视化（report_generate）、与奖惩机制挂钩（award_record / punishment_record）、新生入学建考勤档案（class_committee_duty）。</p>
+
+</div>
+</article>
+<section class="related">
+<h2>相关阅读</h2>
+<ul>
+<li><a href="%e6%95%99%e8%82%b2ai%e8%bf%bd%e8%b8%aa%c2%b7%e8%8b%b1%e6%96%87%e4%b8%96%e7%95%8c%ef%bc%9a%e5%8d%b1%e6%9c%ba%e3%80%81%e5%b9%b3%e5%8f%b0%e6%9c%9f%e4%b8%8e%e9%80%89%e6%8b%a9%e6%9d%83%ef%bc%8c%e6%ac%a7.html">教育AI追踪·英文世界：危机、平台期与选择权，欧美这一周在问“谁来负责”</a><time>2026-12-04</time></li>
+<li><a href="%e6%95%99%e8%82%b2ai%e8%bf%bd%e8%b8%aa%c2%b7%e4%b8%ad%e6%96%87%e4%b8%96%e7%95%8c%ef%bc%9a%e6%94%bf%e7%ad%96%e8%90%bd%e5%88%b0%e8%af%be%e8%a1%a8%e4%b8%8a%ef%bc%8c%e8%af%be%e5%a0%82%e5%9c%a8%e6%8a%8aai.html">教育AI追踪·中文世界：政策落到课表上，课堂在把AI变成具体做法</a><time>2026-12-04</time></li>
+<li><a href="kan-taiwe-ru-he-kuai-su-jiang-shi-juan-zhuan-huan-cheng-ke-jiao-hu-de-jiang-ping-ke-jian.html">看Taiwe如何快速将试卷转换成可交互的讲评课件</a><time>2026-12-03</time></li>
+</ul>
+</section>
+</main>
+<footer>© 2025-2026 <a href="https://www.tangest.cn">堂测</a>网 &nbsp;|&nbsp; 数据驱动，因材施教<br><a href="index.html">首页</a> · <a href="blogging.html">堂测动态</a> · <a href="servies.html">相关报道</a> · <a href="faq.html">帮助</a></footer>
+</body>
+</html>

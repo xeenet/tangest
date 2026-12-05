@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>音频剪辑备注 - 堂测网</title>
+<meta name="description" content="微课录完交给剪辑，最怕对方一句“哪段留、哪段剪”。音频剪辑备注把它变成一张时间轴剪辑单：每个时间段留还是剪、为什么，一次写清，重点段不被误剪。这条讲清怎么用、示例什么样、它不做什么。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="堂测网">
+<meta property="og:title" content="音频剪辑备注 - 堂测网">
+<meta property="og:description" content="微课录完交给剪辑，最怕对方一句“哪段留、哪段剪”。音频剪辑备注把它变成一张时间轴剪辑单：每个时间段留还是剪、为什么，一次写清，重点段不被误剪。这条讲清怎么用、示例什么样、它不做什么。">
+<meta property="og:url" content="https://xeenet.github.io/tangest/taiwe-skill-13-audio_edit_notes.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="音频剪辑备注 - 堂测网">
+<meta name="twitter:description" content="微课录完交给剪辑，最怕对方一句“哪段留、哪段剪”。音频剪辑备注把它变成一张时间轴剪辑单：每个时间段留还是剪、为什么，一次写清，重点段不被误剪。这条讲清怎么用、示例什么样、它不做什么。">
+<link rel="canonical" href="https://xeenet.github.io/tangest/taiwe-skill-13-audio_edit_notes.html">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"音频剪辑备注","datePublished":"2026-12-04","author":{"@type":"Organization","name":"堂测"},"publisher":{"@type":"Organization","name":"堂测"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://xeenet.github.io/tangest/taiwe-skill-13-audio_edit_notes.html"}}
+</script>
+</head>
+<body>
+<header class="topnav"><div class="topnav-inner">
+<a class="logo" href="index.html">堂测<em>网</em></a>
+<nav>
+<a href="index.html">首页</a>
+<a href="index.html#articles" class="active">文章</a>
+<a href="blogging.html">堂测动态</a>
+<a href="servies.html">相关报道</a>
+<a href="faq.html">帮助</a>
+</nav>
+</div></header>
+<main class="main">
+<nav class="crumbs"><a href="index.html">首页</a> / <a href="index.html#articles">文章</a> / 音频剪辑备注</nav>
+<article class="article">
+<h1>音频剪辑备注</h1>
+<div class="meta"><b>堂测小编</b> · 2026-12-04 · 堂测网</div>
+<div class="article-body">
+<h2>场景</h2>
+<p>微课录完要交给剪辑，对方问“哪段留、哪段剪、哪里配背景音乐”，老师口头说不清，只能把原片整个发过去。剪完发现重点推导被快进带过，返工一轮。</p>
+<h2>怎么用</h2>
+<p>老师给两样：音频描述（录了什么、讲什么、多长）+ 音频时长；选填重点段落、剪辑风格、音效说明。<a href="https://taiwe.cn">TAIWE</a> 会根据老师输入的内容自动匹配并启用相应技能；老师也可以直接输入英文技能名调用，例如 <code>/audio_edit_notes</code>。代表触发语包括“帮我写一个这段录音的剪辑备注”“给这个5分钟微课写剪辑脚本”“标注一下这段课堂实录的剪辑点”“帮我做一个音频的时间节点备注”“这段录音需要剪辑，帮我写备注”。</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>输入（必填）</td>
+<td>音频描述 + 音频时长</td>
+</tr>
+<tr>
+<td>输入（选填）</td>
+<td>重点段落、剪辑风格、音效说明</td>
+</tr>
+<tr>
+<td>输出</td>
+<td>时间轴剪辑单（每行 = 时间点 + 剪辑操作 + 说明）；需要音效说明时附音效备注</td>
+</tr>
+<tr>
+<td>场景</td>
+<td>微课后期、说课录音整理、课堂实录剪辑交接</td>
+</tr>
+</tbody>
+</table>
+<h2>示例</h2>
+<p>初中数学勾股定理微课，总时长 8 分 32 秒，时间轴 8 行（片头保留、复习导入保留、新课讲授剪辑、重点强调保留、例题讲解剪辑、练习巩固保留、总结提升剪辑、结束页保留），附音效备注四条：片头轻音乐淡入 2 秒、转场短促提示音 0.3 秒、重点强调音效强化 1 次、结尾淡出 1.5 秒。以上均为示例数据，仅作示意。</p>
+<h2>为什么这样设计</h2>
+<p>设计原则：口头交代没有落点，逐个时间段标“保留/剪辑”，剪辑的人才能照做；反对一句“全部保留”，因为那等于没写。</p>
+<h2>边界</h2>
+<p>不替老师实际剪辑音频；不处理音质修复/降噪；不生成视频字幕（属 <code>subtitle_srt</code>）；不生成配音稿（属 <code>voiceover_script</code>）。备注不写具体背景音乐文件名，只写类型；不能标“全部保留”。时长未知会反问“请提供音频总时长”；未指定保留段落先按完整版输出并标“请确认需保留的重点段落”。</p>
+<h2>FAQ</h2>
+<ul>
+<li>问：它能直接帮我把音频剪好么？答：不能，它只输出剪辑备注单。</li>
+<li>问：音质有底噪能处理吗？答：不处理，音质修复与降噪不在它的范围。</li>
+<li>问：能顺带生成字幕或配音稿吗？答：不能，分别由 <code>subtitle_srt</code> 和 <code>voiceover_script</code> 负责。</li>
+<li>问：没告诉我保留哪段怎么办？答：先按完整版输出，并标注“请确认需保留的重点段落”。</li>
+<li>问：怎么叫出它？答：说出“帮我写一个这段录音的剪辑备注”等类似话术会自动匹配，也可直接输入 <code>/audio_edit_notes</code>。</li>
+<li>问：示例里的时间是真实课堂吗？答：不是，示例数据仅作示意。
+<strong>技能卡片</strong>：audio_edit_notes（音频剪辑备注）｜解决“哪段留哪段剪”说不清｜适用微课后期、说课录音、课堂实录交接｜不适用实际剪辑、降噪、不生成视频字幕、不生成配音稿｜调用关键词见上；直接调用 <code>/audio_edit_notes</code>｜搭配 subtitle_srt（生成字幕）、storyboard（转分镜参考）、tts_api（TTS 生成配音，剪辑备注控制节奏）。</li>
+</ul>
+
+</div>
+</article>
+<section class="related">
+<h2>相关阅读</h2>
+<ul>
+<li><a href="kan-taiwe-ru-he-kuai-su-jiang-shi-juan-zhuan-huan-cheng-ke-jiao-hu-de-jiang-ping-ke-jian.html">看Taiwe如何快速将试卷转换成可交互的讲评课件</a><time>2026-12-03</time></li>
+<li><a href="%e3%80%8c%e5%8d%81%e4%ba%94%e4%ba%94%e3%80%8d%e6%8a%8a-ai%e6%95%99%e8%82%b2%e5%86%99%e8%bf%9b%e4%ba%94%e5%b9%b4%e8%a7%84%e5%88%92%ef%bc%8c%e8%80%81%e5%b8%88%e6%8e%a5%e4%b8%8b%e6%9d%a5%e8%a6%81.html">「十五五」把 AI+教育写进五年规划，老师接下来要准备什么</a><time>2026-12-03</time></li>
+<li><a href="how-personal-ai-agents-are-changing-the-way-we-work.html">How Personal AI Agents Are Changing the Way We Work</a><time>2026-12-01</time></li>
+</ul>
+</section>
+</main>
+<footer>© 2025-2026 <a href="https://www.tangest.cn">堂测</a>网 &nbsp;|&nbsp; 数据驱动，因材施教<br><a href="index.html">首页</a> · <a href="blogging.html">堂测动态</a> · <a href="servies.html">相关报道</a> · <a href="faq.html">帮助</a></footer>
+</body>
+</html>
