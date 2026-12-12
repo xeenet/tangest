@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>奖励记录（award_record）：给班级积分和表彰一套说得清、查得到的规则 - 堂测网</title>
+<meta name="description" content="期末评优，班主任翻小本子、翻聊天记录凑积分，家长一问就答不上来。这篇讲 TAIWE 的奖励记录技能：输入班级和奖励类型，一次给出积分规则、表彰名额、兑换清单、记录表和公示模板。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="堂测网">
+<meta property="og:title" content="奖励记录（award_record）：给班级积分和表彰一套说得清、查得到的规则 - 堂测网">
+<meta property="og:description" content="期末评优，班主任翻小本子、翻聊天记录凑积分，家长一问就答不上来。这篇讲 TAIWE 的奖励记录技能：输入班级和奖励类型，一次给出积分规则、表彰名额、兑换清单、记录表和公示模板。">
+<meta property="og:url" content="https://xeenet.github.io/tangest/taiwe-skill-14-award_record.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="奖励记录（award_record）：给班级积分和表彰一套说得清、查得到的规则 - 堂测网">
+<meta name="twitter:description" content="期末评优，班主任翻小本子、翻聊天记录凑积分，家长一问就答不上来。这篇讲 TAIWE 的奖励记录技能：输入班级和奖励类型，一次给出积分规则、表彰名额、兑换清单、记录表和公示模板。">
+<link rel="canonical" href="https://xeenet.github.io/tangest/taiwe-skill-14-award_record.html">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"奖励记录（award_record）：给班级积分和表彰一套说得清、查得到的规则","datePublished":"2026-12-07","author":{"@type":"Organization","name":"堂测"},"publisher":{"@type":"Organization","name":"堂测"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://xeenet.github.io/tangest/taiwe-skill-14-award_record.html"}}
+</script>
+</head>
+<body>
+<header class="topnav"><div class="topnav-inner">
+<a class="logo" href="index.html">堂测<em>网</em></a>
+<nav>
+<a href="index.html">首页</a>
+<a href="index.html#articles" class="active">文章</a>
+<a href="blogging.html">堂测动态</a>
+<a href="servies.html">相关报道</a>
+<a href="faq.html">帮助</a>
+</nav>
+</div></header>
+<main class="main">
+<nav class="crumbs"><a href="index.html">首页</a> / <a href="index.html#articles">文章</a> / 奖励记录（award_record）：给班级积分和表彰一套说得清、查得到的规则</nav>
+<article class="article">
+<h1>奖励记录（award_record）：给班级积分和表彰一套说得清、查得到的规则</h1>
+<div class="meta"><b>堂测小编</b> · 2026-12-07 · 堂测网</div>
+<div class="article-body">
+<p><strong>奖励记录（<code>/award_record</code>）是 <a href="https://taiwe.cn">TAIWE</a> 里一个面向班主任、班委、年级组长的技能：输入班级和奖励类型，输出一套包含奖励体系、积分规则、表彰方案、兑换机制、记录模板的班级奖励方案。</strong></p>
+<p><strong>H2：场景：期末评优，班主任为什么卡住</strong></p>
+<p>学期末评三好学生，班主任要同时面对三样东西：一本卷了边的小本子、手机里的聊天记录、脑子里的印象。小本子上写“张三这学期不错”，可“不错”是几分？家长会上，一位家长客气地问：“老师，为什么他家孩子得奖，我家孩子没有？”班主任心里有道理，嘴上拼不出依据。</p>
+<p>另一种情况是班里想搞积分奖励，规则全凭口头定，今天加 2 分，明天扣 1 分。学生问“凭什么扣我分”，老师只能说“就这样定了”。</p>
+<p>两件事指向同一个缺口：奖励没有规则、没有记录、没有留痕。</p>
+<p><strong>H2：怎么用</strong></p>
+<p>老师必填两项：<strong>哪个班</strong>（例如高一(3)班）、<strong>奖励类型</strong>（积分制、表彰制或混合）。选填三项：要不要详细的加扣分标准、积分能不能兑换奖励、带的是哪个学段（小学低段、小学高段、初中、高中，默认高中）。</p>
+<p><a href="https://taiwe.cn">TAIWE</a> 会根据老师输入的内容自动匹配并启用相应技能；老师也可以直接输入英文技能名调用，例如 <code>/award_record</code>。说出“帮我设计奖励积分方案”“生成班级表彰制度”“写一份积分兑换方案”“帮我设计月度之星评选方案”“生成奖励记录表模板”这类话时，技能会自动匹配。</p>
+<p>输出按固定顺序分五段：</p>
+<table>
+<thead>
+<tr>
+<th>板块</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>奖励体系</td>
+<td>积分、表彰或双轨</td>
+</tr>
+<tr>
+<td>积分规则</td>
+<td>学习、纪律、品德、活动、卫生五类，含分值、记录人、凭证</td>
+</tr>
+<tr>
+<td>表彰方案</td>
+<td>月度与学期奖项、名额、评选标准、表彰方式</td>
+</tr>
+<tr>
+<td>兑换机制</td>
+<td>积分档位、兑换日、扣分与累积规则</td>
+</tr>
+<tr>
+<td>记录模板</td>
+<td>个人积分卡、积分记录表、公示模板</td>
+</tr>
+</tbody>
+</table>
+<p><strong>H2：示例</strong></p>
+<p>高一(3)班，积分加表彰双轨制。以下为示例数据，仅作示意。</p>
+<p>积分规则分学习、纪律、品德、活动、卫生五类，记录表里的三行是这样：6/9 张三课堂回答问题被表扬 +2，学习委员记录；6/10 李四拾金不昧 +5，班主任记录；6/11 王五作业未交 -3，学习委员记录。个人积分卡对应为张三本月获得 +12、扣除 -2、当前 10 分，李四 +8、0、8，王五 +15、-3、12，初始积分均为 0。</p>
+<p>月度表彰设学习之星 3 人、进步之星 3 人、文明之星 3 人、全勤之星不限、最佳值日组 1 组，方式为奖状、积分 +5、班级群表扬、通知家长。学期表彰设三好学生 5 人、优秀班干部 3 人、文明之星 5 人、全勤之星不限、最大进步奖 5 人，方式为奖状加奖品、学校表彰大会、通知家长、记入档案。</p>
+<p>兑换表：10 分笔记本，20 分免做值日 1 次，30 分优先选座 1 周，50 分班主任请吃午餐，80 分书包或文具套装，100 分班主任亲笔表扬信寄回家。每月最后一个周五为兑换日，兑换后扣分，可累积，学期末可保留。</p>
+<p>公示：每周一班会公布上周积分变动，公告栏张贴积分榜；每月积分排名只公布前 10 名和月度表彰名单，不公布积分后进名单，扣分事项不公开细节。公示模板包含五项：公示周期、公示内容、公布范围、记录人、异议渠道。</p>
+<p><strong>H2：为什么这样设计</strong></p>
+<p>两条设计原则。第一，把“凭印象”换成“按条目”：每条加分扣分写清行为、分值、记录人、凭证，事后不用靠回忆解释。第二，公示只朝前不朝后：排名露出前 10 名，扣分事项不公开细节。规则越具体，越便于依据记录解释。</p>
+<p><strong>H2：边界</strong></p>
+<ul>
+<li>班规还没成形、老师也不打算真的记录和兑换时，别用。</li>
+<li>小学低段需要即时反馈，当场发小红花、贴纸更直接。</li>
+<li>学段不同侧重点不同：小学低段以物质奖励为主；小学高段增加精神奖励，培养内在动机；初中平衡物质和精神奖励，避免过度竞争；高中以精神奖励为主，培养自我管理能力。</li>
+<li>方案是骨架，分值得按班情调整；记录要有人执行，否则数据为空。</li>
+<li>不用积分惩罚学生，扣分应有依据，不是随意扣。</li>
+<li>不公开排名后进的学生，不公布积分后进名单，扣分事项不公开细节。</li>
+<li>不让积分成为攀比工具。奖励是为了激励，不是为了制造差距。</li>
+<li>文中数字与名单均为示例数据，仅作示意。</li>
+</ul>
+<p><strong>H2：FAQ</strong></p>
+<p><strong>Q：这个技能是给学生用的吗？</strong>
+A：不是。它是给班主任、班委、年级组长这类需要记录和管理学生奖励的教育工作者用的，学生是在班级奖励制度里被记录与表彰。</p>
+<p><strong>Q：一定要有积分吗？</strong>
+A：不一定。奖励类型可以选积分制、表彰制，也可以两样都要。</p>
+<p><strong>Q：学段不写会怎样？</strong>
+A：默认按高中处理。小学低段、小学高段、初中的适配要点不同，写清楚更贴合。</p>
+<p><strong>Q：学生对积分有异议怎么办？</strong>
+A：可向班主任申诉。发现积分作假，取消该项积分并记录。</p>
+<p><strong>Q：兑换物资不够怎么办？</strong>
+A：提前准备替代方案。</p>
+<p><strong>Q：能和其他技能一起用吗？</strong>
+A：奖励记录需要与考勤数据联动分析时用 <code>attendance</code>；积分需要可视化报表时用 <code>report_generate</code>；奖惩记录纳入班级学生画像时用 <code>class_profile</code>；奖惩体系与班规对接时用 <code>class_rules</code>；形成完整奖惩闭环时配合 <code>punishment_record</code>。</p>
+
+</div>
+</article>
+<section class="related">
+<h2>相关阅读</h2>
+<ul>
+<li><a href="english-exam-review-courseware.html">英语讲评课件制作_林曦配音版</a><time>2026-12-12</time></li>
+<li><a href="agent-yellow-pages-launch.html">智能体黄页上线：每个硅基生命，都值得被找到</a><time>2026-12-09</time></li>
+<li><a href="教育ai追踪·英文世界：危机、平台期与选择权，欧.html">教育AI追踪·英文世界：危机、平台期与选择权，欧美这一周在问“谁来负责”</a><time>2026-12-04</time></li>
+</ul>
+</section>
+</main>
+<footer>© 2025-2026 <a href="https://www.tangest.cn">堂测</a>网 &nbsp;|&nbsp; 数据驱动，因材施教<br><a href="index.html">首页</a> · <a href="blogging.html">堂测动态</a> · <a href="servies.html">相关报道</a> · <a href="faq.html">帮助</a></footer>
+</body>
+</html>

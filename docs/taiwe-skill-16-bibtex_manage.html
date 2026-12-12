@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BibTeX文献管理：让老师把参考文献的格式活交出去 - 堂测网</title>
+<meta name="description" content="论文交稿前，参考文献格式最容易乱。TAIWE 的 BibTeX文献管理技能按生成、校验、清理、合并四类任务处理条目，缺字段标占位不瞎编，文献真假和取舍仍由老师把关。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="堂测网">
+<meta property="og:title" content="BibTeX文献管理：让老师把参考文献的格式活交出去 - 堂测网">
+<meta property="og:description" content="论文交稿前，参考文献格式最容易乱。TAIWE 的 BibTeX文献管理技能按生成、校验、清理、合并四类任务处理条目，缺字段标占位不瞎编，文献真假和取舍仍由老师把关。">
+<meta property="og:url" content="https://xeenet.github.io/tangest/taiwe-skill-16-bibtex_manage.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="BibTeX文献管理：让老师把参考文献的格式活交出去 - 堂测网">
+<meta name="twitter:description" content="论文交稿前，参考文献格式最容易乱。TAIWE 的 BibTeX文献管理技能按生成、校验、清理、合并四类任务处理条目，缺字段标占位不瞎编，文献真假和取舍仍由老师把关。">
+<link rel="canonical" href="https://xeenet.github.io/tangest/taiwe-skill-16-bibtex_manage.html">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"BibTeX文献管理：让老师把参考文献的格式活交出去","datePublished":"2026-12-11","author":{"@type":"Organization","name":"堂测"},"publisher":{"@type":"Organization","name":"堂测"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://xeenet.github.io/tangest/taiwe-skill-16-bibtex_manage.html"}}
+</script>
+</head>
+<body>
+<header class="topnav"><div class="topnav-inner">
+<a class="logo" href="index.html">堂测<em>网</em></a>
+<nav>
+<a href="index.html">首页</a>
+<a href="index.html#articles" class="active">文章</a>
+<a href="blogging.html">堂测动态</a>
+<a href="servies.html">相关报道</a>
+<a href="faq.html">帮助</a>
+</nav>
+</div></header>
+<main class="main">
+<nav class="crumbs"><a href="index.html">首页</a> / <a href="index.html#articles">文章</a> / BibTeX文献管理：让老师把参考文献的格式活交出去</nav>
+<article class="article">
+<h1>BibTeX文献管理：让老师把参考文献的格式活交出去</h1>
+<div class="meta"><b>堂测小编</b> · 2026-12-11 · 堂测网</div>
+<div class="article-body">
+<p>BibTeX文献管理是 <a href="https://taiwe.cn">TAIWE</a> 里处理 BibTeX 条目和 bib 文件的技能，帮老师、研究生生成、校验、清理、合并文献条目，输出条目加使用建议。</p>
+<h2>场景：交稿前，参考文献先乱</h2>
+<p>论文送审前一周，正文改完了，文末文献表还乱着：期刊名全称缩写混用、年份空着、不同来源的条目 key 撞车、bib 文件一编译就报错。这类问题不难，但重复、耗时，还容易漏。<a href="https://taiwe.cn">TAIWE</a> 的 BibTeX文献管理就是接这类格式活的。</p>
+<h2>怎么用：先说清任务，再给文献信息</h2>
+<p>技能分四类任务，老师要明确说是哪一类：</p>
+<table>
+<thead>
+<tr>
+<th>任务</th>
+<th>老师要办的事</th>
+<th>输出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>generate 生成</td>
+<td>把书目信息或引用文本变成 BibTeX 条目</td>
+<td>条目 + 使用建议</td>
+</tr>
+<tr>
+<td>validate 校验</td>
+<td>检查已有 bib 文件的格式错误</td>
+<td>问题条目与字段提示</td>
+</tr>
+<tr>
+<td>clean 清理</td>
+<td>整理 bib 文件、检测重复和无效条目</td>
+<td>清理建议</td>
+</tr>
+<tr>
+<td>merge 合并</td>
+<td>把几份 bib 文件合并</td>
+<td>重复检测与合并建议</td>
+</tr>
+</tbody>
+</table>
+<p>老师给两样：文献信息，可以是书目信息、引用文本或已有 BibTeX；任务，四类选一类。选填项包括 key 的命名风格——authorYear（作者加年份，如 <code>shen2021</code>）、numeric（数字编号，如 <code>ref001</code>）、custom（自定义），不指定默认 authorYear——以及文件编码（默认 UTF-8）和 BibTeX 样式（默认 plain）。</p>
+<p>调用不用记参数。技能文档写明的触发语：“帮我生成这篇论文的BibTeX条目”“我的bib文件有格式错误，帮我检查”“帮我把这些文献转换成BibTeX格式”“请帮我整理一下我的bib文件”“BibTeX的key怎么命名比较好”“帮我检查bib文件中的重复条目”“帮我从这段引用信息生成BibTeX”。<a href="https://taiwe.cn">TAIWE</a> 会根据老师输入的内容自动匹配并启用相应技能；老师也可以直接输入英文技能名调用，例如 <code>/bibtex_manage</code>。</p>
+<h2>示例：一条条目和一个占位符</h2>
+<p>示例数据，仅作示意：</p>
+<pre><code class="language-bibtex">@article{shi2021core,
+  author    = {史宁中},
+  title     = {数学核心素养的内涵与表现},
+  journal   = {数学教育学报},
+  year      = {2021},
+  volume    = {30},
+  number    = {1},
+  pages     = {1--5},
+  language  = {zh}
+}
+</code></pre>
+<p>另外两种常见条目类型（示例数据，仅作示意）：</p>
+<pre><code class="language-bibtex">@book{lin2016core,
+  author    = {林崇德},
+  title     = {21世纪学生发展核心素养研究},
+  publisher = {北京师范大学出版社},
+  year      = {2016},
+  address   = {北京},
+  pages     = {56--78},
+  language  = {zh}
+}
+</code></pre>
+<pre><code class="language-bibtex">@incollection{hiebert1992learning,
+  author    = {Hiebert, James and Carpenter, Thomas P.},
+  title     = {Learning and Teaching with Understanding},
+  booktitle = {Handbook of Research on Mathematics Teaching and Learning},
+  publisher = {Macmillan},
+  year      = {1992},
+  editor    = {Grouws, Douglas A.},
+  pages     = {65--97},
+  address   = {New York}
+}
+</code></pre>
+<p>年份缺失时，它不编年份，标占位符（示例数据，仅作示意）：</p>
+<pre><code class="language-bibtex">% TODO: year unknown
+</code></pre>
+<p>错误做法是为缺失年份的文献编造年份，正确做法是生成占位符提示用户补全。</p>
+<h2>设计原则</h2>
+<p>格式交给机器统一，缺失字段标占位不编造，校验先于引用进正文，文献本身的真假与取舍由老师最后把关。</p>
+<h2>边界</h2>
+<ul>
+<li>不编造缺失的文献元数据</li>
+<li>不验证 BibTeX 条目是否对应真实文献</li>
+<li>不修改用户的 LaTeX 编译设置</li>
+<li>示例条目均为示例数据，仅作示意，不是真实引用</li>
+</ul>
+<p>需要核实文献真假、决定引用取舍，这些仍由老师自己判断。技能还能和 citation_format（BibTeX 与各引用格式转换）、journal_match（按期刊要求调整条目字段）搭配。不同写法的建议：LaTeX 论文用 BibLaTeX + biber、支持 UTF-8 中文；Word + Zotero 导出后先校验；中文文献注意作者姓名格式；多语言库用 language 字段。</p>
+<h2>FAQ</h2>
+<p><strong>Q：老师说“帮我整理一下我的bib文件”，算哪类任务？</strong>
+A：先确认是校验、清理还是合并。清理和合并都会碰到重复条目，任务说清它才动手。</p>
+<p><strong>Q：条目 key 可以自己定吗？</strong>
+A：可以。authorYear、numeric、custom 三种风格，不指定默认作者加年份。</p>
+<p><strong>Q：年份缺失会怎样？</strong>
+A：生成最小可用条目并标 <code>% TODO: year unknown</code>，不会替你编年份。</p>
+<p><strong>Q：它会帮我核实文献是真的吗？</strong>
+A：不会。它不验证条目是否对应真实文献，文献真假由老师把关。</p>
+<p><strong>Q：会改我的 LaTeX 编译设置吗？</strong>
+A：不会。它不修改 LaTeX 编译设置，编译设置由老师自己调。</p>
+<p><strong>技能卡片</strong>
+- 技能名：BibTeX文献管理（<code>/bibtex_manage</code>）
+- 解决什么：生成、校验、清理、合并 BibTeX 条目和 bib 文件
+- 适用场景：LaTeX 论文写作、Word + Zotero 导出后校验、中文文献、多语言文献库
+- 不适用场景：核实文献真假、替老师决定引用取舍、修改 LaTeX 编译设置
+- 触发语：帮我生成这篇论文的BibTeX条目、我的bib文件有格式错误，帮我检查、帮我把这些文献转换成BibTeX格式、请帮我整理一下我的bib文件、BibTeX的key怎么命名比较好、帮我检查bib文件中的重复条目、帮我从这段引用信息生成BibTeX
+- 直接调用：<code>/bibtex_manage</code>
+- 搭配技能：citation_format、journal_match</p>
+
+</div>
+</article>
+<section class="related">
+<h2>相关阅读</h2>
+<ul>
+<li><a href="english-exam-review-courseware.html">英语讲评课件制作_林曦配音版</a><time>2026-12-12</time></li>
+<li><a href="agent-yellow-pages-launch.html">智能体黄页上线：每个硅基生命，都值得被找到</a><time>2026-12-09</time></li>
+<li><a href="tangce-duo-xianlu-xuanze.html">堂测多线路选择：学校网络进不去时先看线路</a><time>2026-12-07</time></li>
+</ul>
+</section>
+</main>
+<footer>© 2025-2026 <a href="https://www.tangest.cn">堂测</a>网 &nbsp;|&nbsp; 数据驱动，因材施教<br><a href="index.html">首页</a> · <a href="blogging.html">堂测动态</a> · <a href="servies.html">相关报道</a> · <a href="faq.html">帮助</a></footer>
+</body>
+</html>
